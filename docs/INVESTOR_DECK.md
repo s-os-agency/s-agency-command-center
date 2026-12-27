@@ -8,7 +8,7 @@ COMMAND CENTER
 Federated AI Operations Platform · 2026
 
 ## 2. Problem
-Fragmented agent tools · no shared glass cockpit · regulated theaters need clearance-aware AI with human gates.
+Fragmented agent tools · no shared glass cockpit · regulated theaters need AI with clear responsibility for consequential decisions.
 
 ## 3. Solution
 One Command Center: Super-Agent (Base44) · Glass Orb DS · multi-agent swarm · compliance matrices · open telephony · TTS/TTSL · Stripe Orb Market.
