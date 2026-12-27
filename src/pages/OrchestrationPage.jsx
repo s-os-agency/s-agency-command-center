@@ -7,9 +7,8 @@ const STEPS = [
   { id: 1, name: 'Ingest', tool: 'feeds.normalize' },
   { id: 2, name: 'Route', tool: 'superAgent.invoke' },
   { id: 3, name: 'Swarm', tool: 'agents.swarm' },
-  { id: 4, name: 'Human gate', tool: 'approval.request' },
-  { id: 5, name: 'Act', tool: 'tools.execute' },
-  { id: 6, name: 'Observe', tool: 'metrics.write' },
+  { id: 4, name: 'Act', tool: 'tools.execute' },
+  { id: 5, name: 'Observe', tool: 'metrics.write' },
 ]
 
 export default function OrchestrationPage() {
@@ -33,7 +32,7 @@ export default function OrchestrationPage() {
           <GitBranch className="w-5 h-5 text-cyan-400" />
           <div>
             <h1 className="text-xl font-semibold text-cyan-50">TEAMWORK</h1>
-            <p className="text-xs text-slate-400 font-mono">Human-in-the-loop multi-agent pipelines</p>
+            <p className="text-xs text-slate-400 font-mono">Multi-agent coordination</p>
           </div>
         </div>
         <button onClick={run} disabled={running} className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-cyan-500 text-navy-900 text-sm font-semibold disabled:opacity-50">
