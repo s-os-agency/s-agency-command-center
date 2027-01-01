@@ -1,5 +1,8 @@
 # Agency Command Center v2
 
+
+[**▶ Open the MotionSites repository showcase**](./showcase.html) · HTML preview with Dubai clock (download/open via a local server).
+
 Production dark-mode multi-agent SaaS: glass orbs, Base44 super-agent, Stripe marketplace, TTS/TTSL, open telephony.
 
 **Repo:** https://github.com/s-os-agency/s-agency-command-center  
